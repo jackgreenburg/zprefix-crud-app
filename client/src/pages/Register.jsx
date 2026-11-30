@@ -31,7 +31,7 @@ export default function Register() {
         body: JSON.stringify(form),
       });
       saveSession(session);
-      navigate('/inventory');
+      void navigate('/inventory');
     } catch (err) {
       setError(err.message);
       setSubmitting(false);

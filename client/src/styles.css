@@ -48,3 +48,21 @@
 .error {
   color: #e5484d;
 }
+
+.form.item-edit {
+  max-width: 600px;
+  margin-top: 1rem;
+}
+
+.button-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.button-danger {
+  color: #e5484d;
+}
+
+.button-danger:hover {
+  border-color: #e5484d;
+}

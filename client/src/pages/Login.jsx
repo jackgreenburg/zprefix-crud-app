@@ -21,7 +21,7 @@ export default function Login() {
         body: JSON.stringify({ username, password }),
       });
       saveSession(session);
-      navigate('/inventory');
+      void navigate('/inventory');
     } catch (err) {
       setError(err.message);
       setSubmitting(false);
