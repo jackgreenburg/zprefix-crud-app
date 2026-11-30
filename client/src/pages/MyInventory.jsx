@@ -31,12 +31,11 @@ export default function MyInventory() {
 
   return (
     <section>
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+      <div className="page-header">
         <h1>My Inventory</h1>
         <Link
           to="/items/new"
-          className="button"
-          style={{ color: 'inherit', textDecoration: 'none' }}
+          className="button button-link"
         >
           + New Item
         </Link>

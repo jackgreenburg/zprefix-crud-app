@@ -12,7 +12,7 @@ export default function App() {
   return (
     <>
       <Navbar />
-      <main style={{ padding: '0 1rem' }}>
+      <main className="main">
         <Routes>
           <Route path="/" element={<Navigate to="/items" replace />} />
           <Route path="/items" element={<AllItems />} />

@@ -9,16 +9,9 @@ export default function ItemCard({ item }) {
   return (
     <Link
       to={`/items/${item.id}`}
-      style={{
-        display: 'block',
-        padding: '1rem',
-        border: '1px solid #ccc',
-        borderRadius: '8px',
-        color: 'inherit',
-        textDecoration: 'none',
-      }}
+      className="item-card"
     >
-      <h2 style={{ marginTop: 0, fontSize: '1.2rem' }}>{item.item_name}</h2>
+      <h2>{item.item_name}</h2>
       <p>{truncate(item.description)}</p>
       <p>Quantity: {item.quantity}</p>
     </Link>

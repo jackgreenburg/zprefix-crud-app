@@ -1,12 +1,6 @@
 import { NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../AuthContext';
 
-const linkStyle = ({ isActive }) => ({
-  color: 'inherit',
-  textDecoration: 'none',
-  fontWeight: isActive ? 'bold' : 'normal',
-});
-
 export default function Navbar() {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
@@ -17,31 +11,22 @@ export default function Navbar() {
   }
 
   return (
-    <nav
-      style={{
-        display: 'flex',
-        alignItems: 'center',
-        gap: '1rem',
-        padding: '1rem',
-        borderBottom: '1px solid #ccc',
-        marginBottom: '1rem',
-      }}
-    >
-      <NavLink to="/items" end style={linkStyle}>
+    <nav className="navbar">
+      <NavLink to="/items" end className="nav-link">
         All Items
       </NavLink>
       {user && (
-        <NavLink to="/inventory" style={linkStyle}>
+        <NavLink to="/inventory" className="nav-link">
           My Inventory
         </NavLink>
       )}
       {user && (
-        <NavLink to="/items/new" style={linkStyle}>
+        <NavLink to="/items/new" className="nav-link">
           New Item
         </NavLink>
       )}
 
-      <div style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: '1rem' }}>
+      <div className="navbar-right">
         {user ? (
           <>
             <span>Hi, {user.first_name}</span>
@@ -51,10 +36,10 @@ export default function Navbar() {
           </>
         ) : (
           <>
-            <NavLink to="/login" style={linkStyle}>
+            <NavLink to="/login" className="nav-link">
               Log In
             </NavLink>
-            <NavLink to="/register" style={linkStyle}>
+            <NavLink to="/register" className="nav-link">
               Create Account
             </NavLink>
           </>

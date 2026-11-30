@@ -66,3 +66,69 @@
 .button-danger:hover {
   border-color: #e5484d;
 }
+
+.main {
+  padding: 0 1rem;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 1rem;
+}
+
+.navbar-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-link {
+  color: inherit;
+  text-decoration: none;
+  font-weight: normal;
+}
+
+.nav-link.active {
+  font-weight: bold;
+}
+
+.item-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  text-align: left;
+}
+
+.item-card {
+  display: block;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.item-card h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.button-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.item-description {
+  white-space: pre-wrap;
+}

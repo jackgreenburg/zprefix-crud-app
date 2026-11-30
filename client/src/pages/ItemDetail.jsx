@@ -141,7 +141,7 @@ export default function ItemDetail() {
       ) : (
         <>
           <h1>{item.item_name}</h1>
-          <p style={{ whiteSpace: 'pre-wrap' }}>{item.description}</p>
+          <p className="item-description">{item.description}</p>
           <p>Quantity: {item.quantity}</p>
           {actionError && <p className="error">{actionError}</p>}
           {isOwner && (

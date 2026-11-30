@@ -30,7 +30,7 @@ export default function AllItems() {
     <section>
       <h1>All Items</h1>
       {loading && <p>Loading...</p>}
-      {error && <p style={{ color: '#e5484d' }}>{error}</p>}
+      {error && <p className="error">{error}</p>}
       {!loading && !error && <ItemList items={items} />}
     </section>
   );
