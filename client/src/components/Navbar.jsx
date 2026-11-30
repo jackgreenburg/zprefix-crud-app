@@ -1,4 +1,4 @@
-import { NavLink, useNavigate } from 'react-router-dom';
+import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../AuthContext';
 
 export default function Navbar() {
@@ -12,6 +12,9 @@ export default function Navbar() {
 
   return (
     <nav className="navbar">
+      <Link to="/items">
+        <img src="/frog.svg" alt="Home" className="navbar-logo" />
+      </Link>
       <NavLink to="/items" end className="nav-link">
         All Items
       </NavLink>

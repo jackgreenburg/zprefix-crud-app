@@ -1,5 +1,5 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
-import Navbar from './components/NavBar';
+import Navbar from './components/Navbar';
 import AllItems from './pages/AllItems';
 import Login from './pages/Login';
 import Register from './pages/Register';

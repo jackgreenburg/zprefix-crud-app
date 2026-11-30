@@ -1,3 +1,10 @@
+body {
+  margin: 0 auto;
+  max-width: 1000px;
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+
 .form {
   display: flex;
   flex-direction: column;
@@ -68,7 +75,7 @@
 }
 
 .main {
-  padding: 0 1rem;
+  padding: 0 1rem 2rem;
 }
 
 .navbar {
@@ -78,6 +85,11 @@
   padding: 1rem;
   border-bottom: 1px solid #ccc;
   margin-bottom: 1rem;
+}
+
+.navbar-logo {
+  display: block;
+  height: 2rem;
 }
 
 .navbar-right {
@@ -111,6 +123,25 @@
   border-radius: 8px;
   color: inherit;
   text-decoration: none;
+  --angle: 90deg;
+  --progress: 0%;
+  background: linear-gradient(
+    var(--angle),
+    #eef0ff,
+    #f8f9ff var(--progress),
+    transparent var(--progress)
+  );
+  transition: --progress 0.25s ease-in;
+}
+
+@property --progress {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 0%;
+}
+
+.item-card:hover {
+  --progress: 100%;
 }
 
 .item-card h2 {
