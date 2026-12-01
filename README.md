@@ -5,6 +5,12 @@ Full-stack inventory app for Stage 3 of the Z-Prefix Rigorous Award Pipeline.
 - **Inventory managers** can create an account, log in, and create, view, edit, and delete their own items.
 - **Visitors** (not logged in) can browse every item and view any single item.
 
+## Live Demo
+
+**https://greenburg.page**, with the API at https://api.greenburg.page.
+
+> **The first load may be slow.** The API runs on a free plan that sleeps after periods without traffic.
+
 ## Tech Stack
 
 | Layer     | Choice                                                         |
